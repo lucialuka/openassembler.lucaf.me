@@ -1,0 +1,6 @@
+{
+  "name": "OpenAssembler",
+  "description": "Native SM80 GPU compiler and runtime for Python models, CUDA C/C++, and PTX — compiling directly to 128-bit NVIDIA SASS without ptxas or cuBLAS fallbacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
