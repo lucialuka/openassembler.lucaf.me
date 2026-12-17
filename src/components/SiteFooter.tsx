@@ -67,6 +67,16 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
               </li>
               <li>
                 <a
+                  href={PROJECT_LINKS.personalSite}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-neutral-300 hover:text-white transition-colors"
+                >
+                  Lucas Fang (lucaf.me)
+                </a>
+              </li>
+              <li>
+                <a
                   href={PROJECT_LINKS.liquidGlassDocs}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -80,7 +90,17 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
         </div>
 
         <div className="mt-10 pt-6 border-t border-white/[0.06] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-neutral-500">
-          <span>Qingyang Lucas Fang · OpenAssembler v0.4.0</span>
+          <span>
+            <a
+              href={PROJECT_LINKS.personalSite}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-neutral-300 transition-colors"
+            >
+              Qingyang Lucas Fang
+            </a>
+            {' · OpenAssembler v0.4.0'}
+          </span>
           <span>Python 3.12+ · Linux and macOS · NVIDIA A100 (SM80)</span>
         </div>
       </div>

@@ -5,7 +5,9 @@
 
 export const PROJECT_LINKS = {
   domain: 'https://openassembler.lucaf.me',
+  personalSite: 'https://lucaf.me',
   github: 'https://github.com/lucialuka/OpenAssembler',
+  websiteRepo: 'https://github.com/lucialuka/openassembler.lucaf.me',
   arxiv: 'https://arxiv.org/abs/2612.18701v1',
   arxivPdf: 'https://arxiv.org/pdf/2612.18701v1',
   liquidGlassDocs: 'https://liquidglass.onemorethink.dev/docs',
